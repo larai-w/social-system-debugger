@@ -1,0 +1,41 @@
+{
+  "id": "2027-W06",
+  "title": {
+    "ja": "同じ話だけが、回ってくる町",
+    "en": "The Town Where Only the Same Story Comes Around"
+  },
+  "intro": {
+    "ja": "朝、となりの人と話しても、出てくるのは同じ話ばかり。町には別の見方をしている人もいるのに、その声は届く前にふるい落とされている。だれかが隠したわけではない。似た話ばかりを通すしくみが、少しずつ強くなっていた。ふるいの目を広げて、ちがう見方がもう一度届く町に戻せるか。",
+    "en": "In the morning you talk with a neighbor, and it is the same story again. Some people in town see things differently, but their voices are filtered out before they arrive. Nobody hid them. The system that lets similar stories through simply grew stronger, little by little. Can you widen the filter and let different views reach the town again?"
+  },
+  "page": 1,
+  "params": {
+    "p1": {
+      "f": 78,
+      "e": 50,
+      "al": "greedy"
+    },
+    "hint": {
+      "ja": "情報フィルタリング率を20以下まで下げてください。ちがう見方が届くようになると、情報多様性は80以上、情報健全性は75以上まで戻ります。倫理スコアは今のままでも届きます。",
+      "en": "Lower the information filtering rate to 20 or below. Once different views can reach people, information diversity returns to 80 or above and information health to 75 or above. You can get there without changing the ethics score."
+    }
+  },
+  "goal": {
+    "ja": "情報多様性を80以上、情報健全性を75以上まで戻す",
+    "en": "Bring information diversity back to 80+ and information health to 75+"
+  },
+  "goalConds": [
+    {
+      "metric": "diversity",
+      "op": ">=",
+      "value": 80
+    },
+    {
+      "metric": "infoH",
+      "op": ">=",
+      "value": 75
+    }
+  ],
+  "difficulty": "easy",
+  "discoveryId": "sce_echo_trap"
+}

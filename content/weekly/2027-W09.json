@@ -1,0 +1,40 @@
+{
+  "id": "2027-W09",
+  "title": {
+    "ja": "バス停を決めるのは、バスに乗る人",
+    "en": "The People Who Ride the Bus Decide Where It Stops"
+  },
+  "intro": {
+    "ja": "バス停をどこに置くか。町の話し合いに、町の外から何千もの意見が届いた。どれも声が大きく、言い切る言葉が多い。毎朝そのバスで病院に通う人の一言は、いちばん下に埋もれていた。だれの声を先に聞くか、順番を決め直す。毎日バスに乗る人の声を、いちばん上に戻せるか。",
+    "en": "Where should the bus stop go? Thousands of opinions poured into the town's discussion from outside. They were loud, and most of them sounded certain. The one line from a person who takes that bus to the hospital every morning was buried at the bottom. Decide again whose voice is heard first. Can you bring the voices of the daily riders back to the top?"
+  },
+  "page": 4,
+  "params": {
+    "p4": {
+      "ext": 90,
+      "gam": 45
+    },
+    "hint": {
+      "ja": "パケットフィルタを実行して、外から押し寄せる声をいったん整理してください。そのうえで目的関数のゲーム化を20以下まで下げると、当事者コミット比率は80以上に戻り、パケットドロップ率は20以下まで下がります。",
+      "en": "Run packet filtering to sort out the flood of outside voices. Then lower gamification to 20 or below: the stakeholder commit ratio returns to 80 or above and the packet drop rate falls to 20 or below."
+    }
+  },
+  "goal": {
+    "ja": "当事者コミット比率を80以上まで戻し、パケットドロップ率を20以下まで下げる",
+    "en": "Restore the stakeholder commit ratio to 80+ and cut the packet drop rate to 20 or below"
+  },
+  "goalConds": [
+    {
+      "metric": "ratio",
+      "op": ">=",
+      "value": 80
+    },
+    {
+      "metric": "drop",
+      "op": "<=",
+      "value": 20
+    }
+  ],
+  "difficulty": "normal",
+  "discoveryId": "sce_stakeholder_voice"
+}

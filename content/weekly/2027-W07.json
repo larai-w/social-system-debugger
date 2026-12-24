@@ -1,0 +1,43 @@
+{
+  "id": "2027-W07",
+  "title": {
+    "ja": "先に直して、あとで話す町",
+    "en": "The Town That Fixes First and Talks Later"
+  },
+  "intro": {
+    "ja": "水道管が破れた朝。まず始まったのは、「だれの責任か」の話し合いだった。そのあいだも、水は道にあふれ続けている。この町では、動ける手の4分の1が、責任の押しつけ合いに使われていた。まず直す。話し合うのは、水が止まってから。そう決めて、働く手を修理に戻せるか。",
+    "en": "The morning a water main broke, the first thing that started was a meeting about whose fault it was. All the while, water kept pouring into the street. In this town, a quarter of the hands that could be working were busy passing the blame. Fix it first. Talk once the water has stopped. Can you make that the rule and put those hands back on the repair?"
+  },
+  "page": 2,
+  "params": {
+    "p2": {
+      "s": 50,
+      "d": 50,
+      "e": 45,
+      "al": "greedy",
+      "reboot": false
+    },
+    "hint": {
+      "ja": "倫理スコアを85近くまで上げ、方針を長期最適（DP）に切り替えてください。責任の押しつけ合いに使われていた手が修理に戻り、修復への配分は90以上、インフラ維持力は80以上まで上がります。",
+      "en": "Raise the ethics score to around 85 and switch the strategy to long-term (DP). The hands spent on blame go back to repair: the repair share rises to 90 or above and infrastructure to 80 or above."
+    }
+  },
+  "goal": {
+    "ja": "修復への配分（CPU Repair）を90以上にし、インフラ維持力を80以上まで上げる",
+    "en": "Raise the repair share (CPU Repair) to 90+ and infrastructure to 80+"
+  },
+  "goalConds": [
+    {
+      "metric": "cpuRepair",
+      "op": ">=",
+      "value": 90
+    },
+    {
+      "metric": "infra",
+      "op": ">=",
+      "value": 80
+    }
+  ],
+  "difficulty": "normal",
+  "discoveryId": "sce_ethics_cascade"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "2027-W08",
+  "title": {
+    "ja": "画面を閉じて、見に行く",
+    "en": "Close the Screen and Go and Look"
+  },
+  "intro": {
+    "ja": "「川があふれたらしい」。夜のうちに、その話が町じゅうに広まった。写真もついている。けれど、川のそばに住む人に電話をかけた人は、まだ一人もいない。不安や怒りは、確かめる前のほうが速く広がる。画面を閉じて、見に行く。知っている人に聞いてみる。その習慣を町に戻して、広がった熱を冷ませるか。",
+    "en": "\"I heard the river flooded.\" Overnight the story spread through the whole town, with a photo attached. Yet not one person has called anyone who lives by the river. Fear and anger travel fastest before anyone checks. Close the screen and go and look. Ask someone who knows. Can you bring that habit back and let the heat cool down?"
+  },
+  "page": 3,
+  "params": {
+    "p3": {
+      "depth": 4,
+      "ground": 10,
+      "lr": 75
+    },
+    "hint": {
+      "ja": "現実同期レート（グラウンディング）を80近くまで上げてください。確かめに行く人が増えるほど、うわさの熱は冷めていきます。探索深度も8まで上げると、認知健全性が85以上に戻り、正義感カウンター（ドーパミン）は15以下まで下がります。",
+      "en": "Raise grounding to around 80. The more people go and check, the faster the heat of the rumor cools. Raise search depth to 8 as well, and cognitive integrity returns to 85 or above while the righteousness counter (dopamine) falls to 15 or below."
+    }
+  },
+  "goal": {
+    "ja": "現実同期レートを70以上に保ち、認知健全性を85以上、正義感カウンター（ドーパミン）を15以下にする",
+    "en": "Keep grounding at 70+, bring cognitive integrity to 85+ and the righteousness counter (dopamine) to 15 or below"
+  },
+  "goalConds": [
+    {
+      "metric": "groundingRate",
+      "op": ">=",
+      "value": 70
+    },
+    {
+      "metric": "integrity",
+      "op": ">=",
+      "value": 85
+    },
+    {
+      "metric": "dopamine",
+      "op": "<=",
+      "value": 15
+    }
+  ],
+  "difficulty": "normal",
+  "discoveryId": "sce_cognitive_grounding"
+}
