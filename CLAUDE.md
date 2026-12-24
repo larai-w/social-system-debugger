@@ -47,6 +47,7 @@
 
 ## 進捗ログ（新しいものを上に追記）
 
+- ✅ **週次補充 2027-W06〜W09（2026-12-24・直営）**: 4ページ1本ずつ。W06=P1 フィルタリング「同じ話だけが、回ってくる町」／W07=P2 倫理と方針「先に直して、あとで話す町」／W08=P3 現実同期「画面を閉じて、見に行く」／W09=P4 外部流入とゲーム化「バス停を決めるのは、バスに乗る人」。**ことばの方針を変えた**: 抽象的な言い回しをやめ、水道管・川・バス停など、暮らしの場面から始める（ownerの指摘「意味がわからない」を受けて）。ヒントどおりに動かした値を実エンジンの式で確認し、`npm run check` は全部通過。在庫は **2027-W09 まで**。
 - ✅ **Google Play で公開（2026-10-19）**: 10/8 に製品版を審査に送信 → 10/12 承認（「管理対象の公開」がオンのため公開待ちだった）→ 10/19 にownerの指示で公開。配信は全部の国（承認済みの変更は「全部公開」か「全部削除」しか選べず、国だけ外せなかった）。ログインなしでストアのページが開くのを確認。あわせて紹介ページに Google Play へのボタン（#230）、週次シナリオの在庫チェック（weekly-rotate）を有効化。iOS（App Store）は未提出。
 - ✅ **ネイティブストア提出直前化（2026-08-14・直営）**: owner承認済みの恒久ID `jp.veai.socialdebugger` とCloudFront週次配信URLを固定し、Webは同一オリジン・ネイティブは絶対URLを選ぶ分岐をテストで固定。Android Studio／SDK API 36／Temurin 21を導入し、iOS privacy manifest・暗号化申告・生成素材を `npm run native:prepare` で冪等に反映するよう自動化。生成済みiOS/Androidプロジェクト（gitignore対象）で、iOS unsigned device buildとAndroid debug buildがともに成功し、`store:preflight` は **15/15 PASS**。残るのはストアアカウント・ID登録、署名、実機確認、掲載情報・申告、内部テスト配布と提出の人間ゲート。
 - ✅ **ストア提出準備の自動監査（2026-08-13・直営）**: `npm run store:preflight` を追加し、恒久appId、Xcode/JDK/Android SDK、API 36、ネイティブ週次配信URL、Apple required-reason API、アイコン/スプラッシュ、ストア画像6枚、プライバシー文面、ネイティブプロジェクト生成を fail-closed で判定。Xcode 26.2・Capacitor API 36・画像素材・iOS privacy manifest はPASS。残ゲートは owner承認のappId、Android Studio/JDK、ネイティブ配信URL、承認後のiOS/Android生成。Chart.js CDN記述と「データ収集なし」表現を現実の同梱ライブラリ／任意Formspree送信に修正し、2026年のApple/Google公式要件に合わせた `docs/store-submission.md` を復元。
