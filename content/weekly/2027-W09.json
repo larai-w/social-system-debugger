@@ -15,8 +15,8 @@
       "gam": 45
     },
     "hint": {
-      "ja": "パケットフィルタを実行して、外から押し寄せる声をいったん整理してください。そのうえで目的関数のゲーム化を20以下まで下げると、当事者コミット比率は80以上に戻り、パケットドロップ率は20以下まで下がります。",
-      "en": "Run packet filtering to sort out the flood of outside voices. Then lower gamification to 20 or below: the stakeholder commit ratio returns to 80 or above and the packet drop rate falls to 20 or below."
+      "ja": "先に、目的関数のゲーム化を20以下まで下げてください。そのあとでパケットフィルタを実行すると、外から押し寄せる声が数秒のあいだ整理されます。そのあいだに、当事者コミット比率は80以上に戻り、パケットドロップ率は20以下まで下がります。",
+      "en": "First, lower gamification to 20 or below. Then run packet filtering, which holds back the flood of outside voices for a few seconds. In that window the stakeholder commit ratio returns to 80 or above and the packet drop rate falls to 20 or below."
     }
   },
   "goal": {

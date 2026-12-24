@@ -108,6 +108,7 @@ social-system-debugger/
 2. **ゴールは宣言的**に：`goalConds: [{ "metric": "diversity", "op": ">=", "value": 80 }, …]`（AND結合）。`metric` は `metrics*` の返り値キー（`diversity/entropy/legitimacy/brand/redundancy/infra/integrity/ratio/drop` など）＋パラメータ（`ethicsScore/skillStock/searchDepth` 等）。判定は `scenario.js` の `evalGoalConds()` が評価。
 3. **`latest.json` の差し替えは自動**：`weekly-rotate.yml` が毎週月曜 0:00 JST にその週の `2026-Wxx.json` を `latest.json` へコピー＆コミットし、Pages/AWS デプロイまで起動する。**人間の作業は「その週のJSONを1枚追加して PR する」だけ**（アプリは起動時に `latest.json` を fetch。`scenario.js` の `CONTENT_BASE_URL` が配信元）。在庫が無い週はローテが失敗して「書き足して」というリマインダーになる。
 4. ローカル検証: `npm run validate:weekly`（ja/en 欠けやopの不正を弾く）＋ `npm test`（`tests/weekly-reachability.test.mjs` と `tests/weekly-reachability-p234.test.mjs` が **goalConds の metric 名の実在・開始即クリア・放置クリア・到達不能を自動判定**。タイポで誰もクリアできないシナリオは CI で弾かれる）。**サブエージェントへの完全委任が可能**: JSON を作成して `npm run check` が green になれば完了（到達可能性の判断はCIに任せる。コミットは親が行う）。
+   - PAGE 4 のパケットフィルタは**5秒で元に戻る**。ヒントは「先にゲーム化を下げる → そのあとフィルタを実行」の順で書く（逆だと、つまみを動かしている間に効果が切れてクリアしにくい。順番は CI では見つからない）。
 5. PR → main マージで `deploy-aws.yml` が S3 反映＋`latest.json` 無効化まで自動。
 - **禁止**: 実在の特定の国・自治体・人物の名指し（エチケット方針）。既存プリセットの変奏で抽象的に。
 
